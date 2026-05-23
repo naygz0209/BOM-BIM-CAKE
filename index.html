@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOM BIM CAKE</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- HERO -->
+
+  <header class="hero">
+
+    <img src="logo-bim-bom-cake.png" alt="BOM BIM CAKE" class="logo">
+
+    <h1>BOM BIM CAKE</h1>
+
+    <p>Pasteles y postres hechos con amor 💕</p>
+
+    <a href="#" class="btn">Hacer pedido</a>
+
+  </header>
+
+  <!-- CARDS -->
+
+  <section class="cards">
+
+    <article class="card">
+      <h2>🎂 Pasteles</h2>
+      <p>Chocolate, vainilla, fresa y tres leches.</p>
+    </article>
+
+    <article class="card">
+      <h2>🧁 Cupcakes</h2>
+      <p>Coloridos, personalizados y deliciosos.</p>
+    </article>
+
+    <article class="card">
+      <h2>🍓 Pedidos</h2>
+      <p>Personaliza tu postre para cualquier ocasión.</p>
+    </article>
+
+  </section>
+
+  <footer>
+    © 2026 BOM BIM CAKE
+  </footer>
+
+  <!-- CHATBOT -->
+
+  <div class="chat-window" id="chatWindow">
+
+    <div class="chat-header">
+
+      <div>
+        <strong>DulceBot 🍰</strong>
+        <small>Asistente de BOM BIM CAKE</small>
+      </div>
+
+      <button onclick="cerrarChat()">×</button>
+
+    </div>
+
+    <div class="chat-body" id="chatBody">
+
+      <p class="bot">
+        ¡Hola! Soy DulceBot 🍓 ¿En qué puedo ayudarte hoy?
+      </p>
+
+      <div class="chat-options">
+
+        <button onclick="responder('productos')">
+          🍰 Ver productos
+        </button>
+
+        <button onclick="responder('sabores')">
+          🍫 Sabores
+        </button>
+
+        <button onclick="responder('horarios')">
+          🕒 Horarios
+        </button>
+
+        <button onclick="responder('pedido')">
+          🛒 Hacer pedido
+        </button>
+
+        <button onclick="responder('contacto')">
+          📱 Contacto
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="chat-input">
+
+      <input
+        type="text"
+        id="mensajeUsuario"
+        placeholder="Escribe tu mensaje..."
+        onkeydown="detectarEnter(event)"
+      >
+
+      <button onclick="enviarMensaje()">
+        Enviar
+      </button>
+
+    </div>
+
+  </div>
+
+  <button class="chatbot" onclick="abrirChat()">
+    💬 Chatbot
+  </button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
